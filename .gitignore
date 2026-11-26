@@ -171,6 +171,8 @@ assets/php/whm_tokens.json
 
 # Lost customer scan results: customer names, reasons, sites (do not commit)
 /modules/competitorScan/cache/
+# Data export: dompdf font cache (generated)
+/modules/export/cache/
 
 # Payments API secret (credential, do not commit)
 assets/db/payments_secret.txt

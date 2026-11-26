@@ -410,6 +410,14 @@ include ('assets/api/checkSession.php');
                                 <p>All Tools</p>
                             </a>
                         </li>
+                        <?php if($teamID == 5){ ?>
+                        <li class="nav-item pl-2">
+                            <a href="modules/export/views/index.php" target="_blank" class="nav-link">
+                                <i class="nav-icon mr-3 bi bi-database-down"></i>
+                                <p>Data Export &nbsp; <i class="bi bi-box-arrow-up-right"></i></p>
+                            </a>
+                        </li>
+                        <?php } ?>
                     </ul>
                 </li>
 
